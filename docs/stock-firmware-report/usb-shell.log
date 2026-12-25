@@ -1,0 +1,100 @@
++ date
+Thu Feb 16 12:13:45 CST 2023
++ uname -a
+Linux RuiSuo 5.10.160-g3ee18cae74dc-dirty #1 SMP Mon Mar 9 14:39:53 CST 2026 aarch64 GNU/Linux
++ cat /proc/cmdline
+boot=UUID=0903-4327 disk=UUID=30fcea21-8a20-43e2-b5aa-e2c529f09ecf quiet console=ttyFIQ0 console=tty0 net.iframes=0 fbcon=rotate:3 ssh consoleblank=0 rw rootwait earlycon=uart8250,mmio32,0xff178000 root=PARTUUID=614e0000-0000 rootfstype=ext4 overlayroot=device:dev=PARTLABEL=STORAGE,fstype=ext4,mkfs=1,bootfromnand=1
++ tr -d '\0'
+Rockchip rk3326 evb lpddr3 v12 board for linux+ echo
+
++ tr '\0' '\n'
+rockchip,rk3326-evb-lp3-v12-linux
+rockchip,rk3326
++ zcat /proc/config.gz
++ dmesg
++ lsmod
++ lsusb
++ cat /proc/cpuinfo
++ cat /proc/meminfo
++ cat /proc/partitions
++ mount
++ df -h
++ ip addr
++ ps
++ cat /proc/bus/input/devices
++ cat /sys/kernel/debug/gpio
++ cat /sys/kernel/debug/pinctrl/pinctrl-rockchip-pinctrl/pinmux-pins /sys/kernel/debug/pinctrl/rk805-pinctrl-rk817-pinctrl/pinmux-pins
++ cat /sys/class/drm/card0-DSI-1/modes
++ ls -la /sys/class/net /sys/class/udc /sys/bus/usb/devices /sys/class/power_supply /dev/tty /dev/tty0 /dev/tty1 /dev/tty10 /dev/tty11 /dev/tty12 /dev/tty13 /dev/tty14 /dev/tty15 /dev/tty16 /dev/tty17 /dev/tty18 /dev/tty19 /dev/tty2 /dev/tty20 /dev/tty21 /dev/tty22 /dev/tty23 /dev/tty24 /dev/tty25 /dev/tty26 /dev/tty27 /dev/tty28 /dev/tty29 /dev/tty3 /dev/tty30 /dev/tty31 /dev/tty32 /dev/tty33 /dev/tty34 /dev/tty35 /dev/tty36 /dev/tty37 /dev/tty38 /dev/tty39 /dev/tty4 /dev/tty40 /dev/tty41 /dev/tty42 /dev/tty43 /dev/tty44 /dev/tty45 /dev/tty46 /dev/tty47 /dev/tty48 /dev/tty49 /dev/tty5 /dev/tty50 /dev/tty51 /dev/tty52 /dev/tty53 /dev/tty54 /dev/tty55 /dev/tty56 /dev/tty57 /dev/tty58 /dev/tty59 /dev/tty6 /dev/tty60 /dev/tty61 /dev/tty62 /dev/tty63 /dev/tty7 /dev/tty8 /dev/tty9 /dev/ttyFIQ0 /dev/ttyS1
++ systemctl list-units --no-pager
++ cp /storage/.config/emuelec/configs/emuelec.conf /storage/roms/ports_scripts/usb-shell-report/emuelec.conf
++ '[' -r /sys/firmware/fdt ']'
++ cp /sys/firmware/fdt /storage/roms/ports_scripts/usb-shell-report/live.dtb
++ find /sys/devices /sys/kernel/debug/usb -maxdepth 6 '(' -name otg_mode -o -name dr_mode -o -name mode -o -name role ')'
++ grep -iE 'usb|otg|phy'
++ read -r f
+++ cat /sys/devices/platform/ff2c0000.syscon/ff2c0000.syscon:usb2-phy@100/otg_mode
++ echo '/sys/devices/platform/ff2c0000.syscon/ff2c0000.syscon:usb2-phy@100/otg_mode = otg'
+/sys/devices/platform/ff2c0000.syscon/ff2c0000.syscon:usb2-phy@100/otg_mode = otg
++ read -r f
+++ cat /sys/kernel/debug/usb/ff300000.usb/dr_mode
++ echo '/sys/kernel/debug/usb/ff300000.usb/dr_mode = otg'
+/sys/kernel/debug/usb/ff300000.usb/dr_mode = otg
++ read -r f
+++ find /sys/devices -maxdepth 6 -name otg_mode
++ for f in $(find /sys/devices -maxdepth 6 -name otg_mode 2> /dev/null)
++ echo peripheral
+++ cat /sys/devices/platform/ff2c0000.syscon/ff2c0000.syscon:usb2-phy@100/otg_mode
++ echo 'after write: /sys/devices/platform/ff2c0000.syscon/ff2c0000.syscon:usb2-phy@100/otg_mode = peripheral'
+after write: /sys/devices/platform/ff2c0000.syscon/ff2c0000.syscon:usb2-phy@100/otg_mode = peripheral
++ mountpoint -q /sys/kernel/config
++ G=/sys/kernel/config/usb_gadget/shell
++ '[' '!' -d /sys/kernel/config/usb_gadget/shell ']'
++ mkdir -p /sys/kernel/config/usb_gadget/shell
++ echo 0x1d6b
++ echo 0x0104
++ mkdir -p /sys/kernel/config/usb_gadget/shell/strings/0x409
++ echo handheld0001
++ echo Handheld
++ echo 'Handheld USB Shell'
++ mkdir -p /sys/kernel/config/usb_gadget/shell/configs/c.1/strings/0x409
++ echo serial
++ mkdir -p /sys/kernel/config/usb_gadget/shell/functions/acm.GS0
++ ln -s /sys/kernel/config/usb_gadget/shell/functions/acm.GS0 /sys/kernel/config/usb_gadget/shell/configs/c.1/
++ ls /sys/class/udc
+ff300000.usb
+++ ls /sys/class/udc
+++ head -n1
++ UDC=ff300000.usb
++ '[' -n ff300000.usb ']'
+++ cat /sys/kernel/config/usb_gadget/shell/UDC
++ '[' -z '' ']'
++ echo ff300000.usb
+++ cat /sys/kernel/config/usb_gadget/shell/UDC
++ echo 'UDC bound: ff300000.usb'
+UDC bound: ff300000.usb
++ sleep 2
++ ls -la /dev/ttyGS0
+crw-rw----    1 root     dialout   239,   0 Feb 16 12:13 /dev/ttyGS0
++ cat
++ chmod +x /tmp/usb-shell-loop.sh
++ systemctl stop usb-shell
++ systemd-run --unit=usb-shell /tmp/usb-shell-loop.sh
+Running as unit: usb-shell.service
++ sleep 3
++ dmesg
++ tail -n 60
++ systemctl status usb-shell --no-pager
+● usb-shell.service - /tmp/usb-shell-loop.sh
+     Loaded: loaded (/run/systemd/transient/usb-shell.service; transient)
+  Transient: yes
+     Active: active (running) since Thu 2023-02-16 12:13:48 CST; 3s ago
+   Main PID: 3144 (usb-shell-loop.)
+     CGroup: /system.slice/usb-shell.service
+             ├─3144 /bin/bash /tmp/usb-shell-loop.sh
+             └─3152 /bin/bash /tmp/usb-shell-loop.sh
+
+Feb 16 12:13:48 RuiSuo systemd[1]: Started usb-shell.service.
++ date
+Thu Feb 16 12:13:52 CST 2023
++ sync

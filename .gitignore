@@ -1,0 +1,16 @@
+# Machine-local material: card backups, firmware images, build trees, binaries,
+# and notes that name a specific home network. Never committed.
+/local/
+
+# Credentials and per-owner keys
+.env
+*.pem
+authorized_keys
+hostkey
+hostkey.pub
+
+# OS and editor litter
+.DS_Store
+._*
+*.swp
+*~

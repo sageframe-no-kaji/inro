@@ -1,0 +1,11 @@
+[Unit]
+Description=Bring up the USB wifi dongle (RTL8188EU driver built for this kernel)
+After=systemd-modules-load.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/storage/netshell/wifi-up.sh
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,110 @@
+  UNIT                                                                                       LOAD   ACTIVE     SUB       JOB   DESCRIPTION
+  sys-devices-platform-backlight-backlight-backlight.device                                  loaded active     plugged         /sys/devices/platform/backlight/backlight/backlight
+  sys-devices-platform-ff158000.serial-tty-ttyS1.device                                      loaded active     plugged         /sys/devices/platform/ff158000.serial/tty/ttyS1
+  sys-devices-platform-ff300000.usb-udc-ff300000.usb.device                                  loaded active     plugged         /sys/devices/platform/ff300000.usb/udc/ff300000.usb
+  sys-devices-platform-ff370000.dwmmc-mmc_host-mmc1-mmc1:b36b-block-mmcblk1-mmcblk1p1.device loaded active     plugged         /sys/devices/platform/ff370000.dwmmc/mmc_host/mmc1/mmc1:b36b/block/mmcblk1/mmcblk1p1
+  sys-devices-platform-ff370000.dwmmc-mmc_host-mmc1-mmc1:b36b-block-mmcblk1-mmcblk1p2.device loaded active     plugged         /sys/devices/platform/ff370000.dwmmc/mmc_host/mmc1/mmc1:b36b/block/mmcblk1/mmcblk1p2
+  sys-devices-platform-ff370000.dwmmc-mmc_host-mmc1-mmc1:b36b-block-mmcblk1-mmcblk1p3.device loaded active     plugged         /sys/devices/platform/ff370000.dwmmc/mmc_host/mmc1/mmc1:b36b/block/mmcblk1/mmcblk1p3
+  sys-devices-platform-ff370000.dwmmc-mmc_host-mmc1-mmc1:b36b-block-mmcblk1.device           loaded active     plugged         /sys/devices/platform/ff370000.dwmmc/mmc_host/mmc1/mmc1:b36b/block/mmcblk1
+  sys-devices-platform-fiq_debugger.0-tty-ttyFIQ0.device                                     loaded active     plugged         /sys/devices/platform/fiq_debugger.0/tty/ttyFIQ0
+  sys-devices-platform-rk817\x2dsound-sound-card0-controlC0.device                           loaded active     plugged         /sys/devices/platform/rk817-sound/sound/card0/controlC0
+  sys-devices-virtual-block-loop0.device                                                     loaded active     plugged         /sys/devices/virtual/block/loop0
+  sys-devices-virtual-block-ram0.device                                                      loaded active     plugged         /sys/devices/virtual/block/ram0
+  sys-devices-virtual-block-zram0.device                                                     loaded active     plugged         /sys/devices/virtual/block/zram0
+  sys-devices-virtual-misc-rfkill.device                                                     loaded active     plugged         /sys/devices/virtual/misc/rfkill
+  sys-module-configfs.device                                                                 loaded active     plugged         /sys/module/configfs
+  sys-module-fuse.device                                                                     loaded active     plugged         /sys/module/fuse
+  -.mount                                                                                    loaded active     mounted         Root Mount
+  flash.mount                                                                                loaded active     mounted         /flash
+  run-credentials-systemd\x2dsysctl.service.mount                                            loaded active     mounted         /run/credentials/systemd-sysctl.service
+  run-credentials-systemd\x2dtmpfiles\x2dsetup.service.mount                                 loaded active     mounted         /run/credentials/systemd-tmpfiles-setup.service
+  run-credentials-systemd\x2dtmpfiles\x2dsetup\x2ddev.service.mount                          loaded active     mounted         /run/credentials/systemd-tmpfiles-setup-dev.service
+  storage-.config-emuelec-themes.mount                                                       loaded active     mounted         /storage/.config/emuelec/themes
+  storage-.update.mount                                                                      loaded active     mounted         /storage/.update
+  storage-roms.mount                                                                         loaded active     mounted         /storage/roms
+  storage.mount                                                                              loaded active     mounted         storage.mount
+  sys-fs-fuse-connections.mount                                                              loaded active     mounted         FUSE Control File System
+  sys-kernel-config.mount                                                                    loaded active     mounted         Kernel Configuration File System
+  sys-kernel-debug.mount                                                                     loaded active     mounted         Kernel Debug File System
+  sys-kernel-tracing.mount                                                                   loaded active     mounted         Kernel Trace File System
+  tmp-assets.mount                                                                           loaded active     mounted         Assets directory
+  tmp-cores.mount                                                                            loaded active     mounted         Cores directory
+  tmp-database.mount                                                                         loaded active     mounted         Database directory
+  tmp-joypads.mount                                                                          loaded active     mounted         Joypad configs directory
+  tmp-overlays.mount                                                                         loaded active     mounted         Overlays directory
+  tmp-shaders.mount                                                                          loaded active     mounted         Shaders directory RetroArch
+  tmp.mount                                                                                  loaded active     mounted         Temporary Directory /tmp
+  var.mount                                                                                  loaded active     mounted         Variable Directory
+  systemd-ask-password-console.path                                                          loaded active     waiting         Dispatch Password Requests to Console Directory Watch
+  systemd-ask-password-wall.path                                                             loaded active     waiting         Forward Password Requests to Wall Directory Watch
+  init.scope                                                                                 loaded active     running         System and Service Manager
+  add-entropy.service                                                                        loaded active     exited          Add random entropy from file
+  avahi-daemon.service                                                                       loaded active     running         Avahi Daemon
+  connman.service                                                                            loaded active     running         Connection service
+  dbus.service                                                                               loaded active     running         D-Bus System Message Bus
+  debug-shell.service                                                                        loaded active     running         Early root shell on /dev/ttyFIQ0 FOR DEBUGGING ONLY
+  emuelec-autostart.service                                                                  loaded activating start     start emuelec user autostart script
+  emuelec-disable_small_cores.service                                                        loaded active     exited          emuelec disable small cores service
+  emustation.service                                                                         loaded active     running         EmulationStation emulator frontend
+  envconfig.service                                                                          loaded active     exited          Generate system-wide /etc/environment file
+  machine-id.service                                                                         loaded active     exited          Setup machine-id
+  network-base.service                                                                       loaded active     exited          Base Network Configuration
+  openssl-config.service                                                                     loaded active     exited          OpenSSL configuration service
+  show-version.service                                                                       loaded active     exited          Show Version
+  storage-log.service                                                                        loaded active     exited          Create Persistent Log Directory on /storage and rotate large logs
+  swap.service                                                                               loaded active     exited          Mounting swapfile
+  systemd-journal-catalog-update.service                                                     loaded active     exited          Rebuild Journal Catalog
+  systemd-journal-flush.service                                                              loaded active     exited          Flush Journal to Persistent Storage
+  systemd-journald.service                                                                   loaded active     running         Journal Service
+  systemd-logind.service                                                                     loaded active     running         User Login Management
+  systemd-modules-load.service                                                               loaded active     exited          Load Kernel Modules
+  systemd-sysctl.service                                                                     loaded active     exited          Apply Kernel Variables
+  systemd-timesyncd-setup.service                                                            loaded active     exited          Setup NTP servers for timesyncd
+  systemd-tmpfiles-setup-dev.service                                                         loaded active     exited          Create Static Device Nodes in /dev
+  systemd-tmpfiles-setup.service                                                             loaded active     exited          Create Volatile Files and Directories
+  systemd-udev-trigger.service                                                               loaded active     exited          Coldplug All udev Devices
+  systemd-udevd.service                                                                      loaded active     running         Rule-based Manager for Device Events and Files
+  systemd-update-utmp.service                                                                loaded active     exited          Record System Boot/Shutdown in UTMP
+  tz-data.service                                                                            loaded active     exited          Setup Timezone data
+  usercache.service                                                                          loaded active     exited          Setup User cache dir
+  userconfig.service                                                                         loaded active     exited          Setup User config dir
+  wpa_supplicant.service                                                                     loaded active     running         WPA supplicant
+  zed-headphones.service                                                                     loaded active     running         Odroid Go Advance Headphone Sense
+  zed-hotkeys.service                                                                        loaded active     running         Odroid Go Advance Hotkeys
+  zed_gadget.service                                                                         loaded active     running         zed gadget
+  -.slice                                                                                    loaded active     active          Root Slice
+  system-modprobe.slice                                                                      loaded active     active          Slice /system/modprobe
+  system-sixaxis.slice                                                                       loaded active     active          Slice /system/sixaxis
+  system.slice                                                                               loaded active     active          System Slice
+  user.slice                                                                                 loaded active     active          User and Session Slice
+  dbus.socket                                                                                loaded active     running         D-Bus System Message Bus Socket
+  systemd-initctl.socket                                                                     loaded active     listening       initctl Compatibility Named Pipe
+  systemd-journald-dev-log.socket                                                            loaded active     running         Journal Socket (/dev/log)
+  systemd-journald.socket                                                                    loaded active     running         Journal Socket
+  systemd-udevd-control.socket                                                               loaded active     running         udev Control Socket
+  systemd-udevd-kernel.socket                                                                loaded active     running         udev Kernel Socket
+  basic.target                                                                               loaded active     active          Basic System
+  emuelec.target                                                                             loaded inactive   dead      start emuelec
+  graphical.target                                                                           loaded active     active          Graphical Interface
+  local-fs.target                                                                            loaded active     active          Local File Systems
+  multi-user.target                                                                          loaded active     active          Multi-User System
+  network.target                                                                             loaded active     active          Network
+  paths.target                                                                               loaded active     active          Path Units
+  slices.target                                                                              loaded active     active          Slice Units
+  sockets.target                                                                             loaded active     active          Socket Units
+  sound.target                                                                               loaded active     active          Sound Card
+  swap.target                                                                                loaded active     active          Swaps
+  sysinit.target                                                                             loaded active     active          System Initialization
+  time-set.target                                                                            loaded active     active          System Time Set
+  timers.target                                                                              loaded active     active          Timer Units
+  usb-gadget.target                                                                          loaded active     active          Hardware activated USB gadget
+  fstrim.timer                                                                               loaded active     waiting         Discard unused blocks once a week
+  systemd-tmpfiles-clean.timer                                                               loaded active     waiting         Daily Cleanup of Temporary Directories
+
+LOAD   = Reflects whether the unit definition was properly loaded.
+ACTIVE = The high-level unit activation state, i.e. generalization of SUB.
+SUB    = The low-level unit activation state, values depend on unit type.
+JOB    = Pending job for the unit.
+
+101 loaded units listed. Pass --all to see loaded but inactive units, too.
+To show all installed unit files use 'systemctl list-unit-files'.

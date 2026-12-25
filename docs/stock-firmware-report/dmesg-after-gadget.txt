@@ -1,0 +1,60 @@
+[   10.955809] systemd[1]: Starting systemd-journald.service...
+[   10.961219] systemd[1]: Starting systemd-tmpfiles-setup-dev.service...
+[   11.075090] systemd[1]: Finished systemd-tmpfiles-setup-dev.service.
+[   11.134695] systemd[1]: Started systemd-journald.service.
+[   11.239377] systemd-journald[326]: Received client request to flush runtime journal.
+[   14.729084] ocv check else..............linek: -880
+[   14.732040] dsoc/1000 = 79, dsoc = 79032, rsoc = 84481, info: zero_link = 0, voltage = 3973, batvol_to_ocv = 0, current = -351, sm_link = -880, remain_cap = 2392520, is_charging=0.
+[   19.502065] systemd-journald[326]: Data hash table of /run/log/journal/b8c57626cd928071b22e4ebc63ee71b1/system.journal has a fill level at 75.1 (1538 of 2047 items, 524288 file size, 340 bytes per hash table item), suggesting rotation.
+[   19.502097] systemd-journald[326]: /run/log/journal/b8c57626cd928071b22e4ebc63ee71b1/system.journal: Journal header limits reached or header out-of-date, rotating.
+[   19.848403] ocv check else..............linek: -880
+[   19.849732] dsoc/1000 = 79, dsoc = 79016, rsoc = 84463, info: zero_link = 0, voltage = 3960, batvol_to_ocv = 0, current = -406, sm_link = -880, remain_cap = 2392004, is_charging=0.
+[   24.969416] ocv check else..............linek: -880
+[   24.979435] dsoc/1000 = 78, dsoc = 78990, rsoc = 84433, info: zero_link = 1295, voltage = 3930, batvol_to_ocv = 4036, current = -532, sm_link = -880, remain_cap = 2391144, is_charging=0.
+[   30.088501] dsoc/1000 = 78, dsoc = 78990, rsoc = 84414, info: zero_link = 1050, voltage = 3950, batvol_to_ocv = 4036, current = -434, sm_link = -880, remain_cap = 2390628, is_charging=0.
+[   33.241434] ready to mount_romfs.sh
+[   33.242735] finished mount_romfs.sh
+[   33.273823] ready to  check_res
+[   33.274139] ready to  check_res end
+[   33.274302] ready to  show splash
+[   33.274415] complete show splash
+[   33.274529] wait start.
+[   33.807402] overlayfs: failed to resolve '/usr/bin/ports': -2
+[   33.838971] sync start.
+[   34.031729] ------------------------
+[   34.134205]  start emustation begin-
+[   35.207383] dsoc/1000 = 78, dsoc = 78990, rsoc = 84390, info: zero_link = 1338, voltage = 3923, batvol_to_ocv = 4032, current = -549, sm_link = -880, remain_cap = 2389940, is_charging=0.
+[   36.078801]  start emustation end-
+[   36.079265]  custom_start.sh begin-
+[   37.159924] ttyFIQ ttyFIQ0: tty_port_close_start: tty->count = 1 port count = 2
+[   40.327205] dsoc/1000 = 78, dsoc = 78990, rsoc = 84366, info: zero_link = 1050, voltage = 3940, batvol_to_ocv = 4033, current = -469, sm_link = -880, remain_cap = 2389252, is_charging=0.
+[   45.448874] dsoc/1000 = 78, dsoc = 78990, rsoc = 84341, info: zero_link = 1050, voltage = 3940, batvol_to_ocv = 4033, current = -465, sm_link = -880, remain_cap = 2388564, is_charging=0.
+[   48.908535] Freeing drm_logo memory: 6080K
+[   50.568376] dsoc/1000 = 78, dsoc = 78990, rsoc = 84311, info: zero_link = 1272, voltage = 3928, batvol_to_ocv = 4031, current = -516, sm_link = -880, remain_cap = 2387704, is_charging=0.
+[   55.686457] dsoc/1000 = 78, dsoc = 78990, rsoc = 84287, info: zero_link = 1314, voltage = 3924, batvol_to_ocv = 4030, current = -531, sm_link = -880, remain_cap = 2387016, is_charging=0.
+[   60.807114] dsoc/1000 = 78, dsoc = 78990, rsoc = 84262, info: zero_link = 1313, voltage = 3922, batvol_to_ocv = 4028, current = -534, sm_link = -880, remain_cap = 2386328, is_charging=0.
+[   65.928029] dsoc/1000 = 78, dsoc = 78990, rsoc = 84226, info: zero_link = 1300, voltage = 3877, batvol_to_ocv = 4023, current = -733, sm_link = -880, remain_cap = 2385296, is_charging=0.
+[   71.048513] dsoc/1000 = 78, dsoc = 78990, rsoc = 84202, info: zero_link = 1381, voltage = 3909, batvol_to_ocv = 4025, current = -583, sm_link = -880, remain_cap = 2384608, is_charging=0.
+[   76.171572] dsoc/1000 = 78, dsoc = 78990, rsoc = 84171, info: zero_link = 1300, voltage = 3907, batvol_to_ocv = 4025, current = -592, sm_link = -880, remain_cap = 2383748, is_charging=0.
+[   81.289744] dsoc/1000 = 78, dsoc = 78990, rsoc = 84141, info: zero_link = 1300, voltage = 3906, batvol_to_ocv = 4024, current = -591, sm_link = -880, remain_cap = 2382888, is_charging=0.
+[   86.407022] dsoc/1000 = 78, dsoc = 78990, rsoc = 84111, info: zero_link = 1300, voltage = 3904, batvol_to_ocv = 4024, current = -600, sm_link = -880, remain_cap = 2382028, is_charging=0.
+[   91.527810] dsoc/1000 = 78, dsoc = 78990, rsoc = 84074, info: zero_link = 1300, voltage = 3903, batvol_to_ocv = 4022, current = -599, sm_link = -880, remain_cap = 2380996, is_charging=0.
+[   96.647224] dsoc/1000 = 78, dsoc = 78990, rsoc = 84050, info: zero_link = 1300, voltage = 3901, batvol_to_ocv = 4021, current = -603, sm_link = -880, remain_cap = 2380308, is_charging=0.
+[  101.767415] dsoc/1000 = 78, dsoc = 78990, rsoc = 84013, info: zero_link = 1300, voltage = 3891, batvol_to_ocv = 4020, current = -646, sm_link = -880, remain_cap = 2379276, is_charging=0.
+[  106.889980] dsoc/1000 = 78, dsoc = 78990, rsoc = 83983, info: zero_link = 1300, voltage = 3905, batvol_to_ocv = 4020, current = -579, sm_link = -880, remain_cap = 2378416, is_charging=0.
+[  112.008677] dsoc/1000 = 78, dsoc = 78990, rsoc = 83953, info: zero_link = 1352, voltage = 3909, batvol_to_ocv = 4020, current = -559, sm_link = -880, remain_cap = 2377556, is_charging=0.
+[  117.130244] dsoc/1000 = 78, dsoc = 78990, rsoc = 83928, info: zero_link = 1306, voltage = 3917, batvol_to_ocv = 4021, current = -524, sm_link = -880, remain_cap = 2376868, is_charging=0.
+[  122.247271] dsoc/1000 = 78, dsoc = 78990, rsoc = 83904, info: zero_link = 1284, voltage = 3917, batvol_to_ocv = 4022, current = -526, sm_link = -880, remain_cap = 2376180, is_charging=0.
+[  127.370152] dsoc/1000 = 78, dsoc = 78990, rsoc = 83874, info: zero_link = 1305, voltage = 3917, batvol_to_ocv = 4021, current = -520, sm_link = -880, remain_cap = 2375320, is_charging=0.
+[  132.488769] dsoc/1000 = 78, dsoc = 78990, rsoc = 83850, info: zero_link = 1304, voltage = 3916, batvol_to_ocv = 4022, current = -531, sm_link = -880, remain_cap = 2374632, is_charging=0.
+[  137.608379] dsoc/1000 = 78, dsoc = 78990, rsoc = 83819, info: zero_link = 1326, voltage = 3915, batvol_to_ocv = 4021, current = -530, sm_link = -880, remain_cap = 2373772, is_charging=0.
+[  142.727230] dsoc/1000 = 78, dsoc = 78990, rsoc = 83795, info: zero_link = 1348, voltage = 3912, batvol_to_ocv = 4021, current = -545, sm_link = -880, remain_cap = 2373084, is_charging=0.
+[  147.847792] dsoc/1000 = 78, dsoc = 78990, rsoc = 83764, info: zero_link = 1325, voltage = 3913, batvol_to_ocv = 4021, current = -541, sm_link = -880, remain_cap = 2372224, is_charging=0.
+[  152.967541] dsoc/1000 = 78, dsoc = 78990, rsoc = 83740, info: zero_link = 1324, voltage = 3914, batvol_to_ocv = 4020, current = -532, sm_link = -880, remain_cap = 2371536, is_charging=0.
+[  158.088863] dsoc/1000 = 78, dsoc = 78990, rsoc = 83716, info: zero_link = 1280, voltage = 3919, batvol_to_ocv = 4021, current = -512, sm_link = -880, remain_cap = 2370848, is_charging=0.
+[  163.207486] dsoc/1000 = 78, dsoc = 78990, rsoc = 83686, info: zero_link = 1323, voltage = 3912, batvol_to_ocv = 4019, current = -538, sm_link = -880, remain_cap = 2369988, is_charging=0.
+[  168.328408] dsoc/1000 = 78, dsoc = 78990, rsoc = 83661, info: zero_link = 1345, voltage = 3909, batvol_to_ocv = 4020, current = -555, sm_link = -880, remain_cap = 2369300, is_charging=0.
+[  173.449446] dsoc/1000 = 77, dsoc = 77990, rsoc = 83637, info: zero_link = 1345, voltage = 3910, batvol_to_ocv = 4019, current = -546, sm_link = -880, remain_cap = 2368612, is_charging=0.
+[  178.572138] dsoc/1000 = 77, dsoc = 77990, rsoc = 83607, info: zero_link = 1321, voltage = 3911, batvol_to_ocv = 4019, current = -543, sm_link = -880, remain_cap = 2367752, is_charging=0.
+[  180.018820] dwc2 ff300000.usb: bound driver configfs-gadget
+[  183.687490] dsoc/1000 = 77, dsoc = 77990, rsoc = 83588, info: zero_link = 1050, voltage = 3940, batvol_to_ocv = 4022, current = -412, sm_link = -880, remain_cap = 2367236, is_charging=0.
