@@ -22,6 +22,7 @@ The project follows the [Ho System](https://github.com/sageframe-no-kaji/ho-syst
 |---|---|
 | `docs/device-profile.md` | The first target device: hardware, stock firmware, ports, quirks |
 | `docs/bring-up.md` | How a shell was obtained on the stock firmware, and what did not work |
+| `docs/base-firmware-test.md` | Whether a community firmware runs on the first target: ArkOS does |
 | `docs/stock-firmware-report/` | Raw evidence read off the device: kernel configuration, boot log, device tree |
 | `bringup/ports/` | Scripts run from the handheld's Ports menu to get the first shell |
 | `bringup/device/` | The boot script and service definitions installed on the handheld |
