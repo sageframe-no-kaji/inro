@@ -40,19 +40,19 @@ A search on 2026-12-25 found no existing gamepad-driven Home Assistant client fo
 
 ## Name
 
-Inro, proposed by Claude and not yet confirmed by Andrew. An inrō (印籠) is the small case worn hanging from the sash, made of stacked compartments, each holding something wanted within reach. Written without the macron for a public project.
+Inro. Proposed by Claude; confirmed by Andrew on 2026-12-26. An inrō (印籠) is the small case worn hanging from the sash, made of stacked compartments, each holding something wanted within reach. Written without the macron for a public project.
 
 Alternatives offered: Temoto (手元, "at hand"), Sensu (扇子, the folding fan).
 
 ## Open questions for the seed
 
-1. Which base firmware, and does any community firmware boot on this board? This is the first gate and is being tested on a spare 16 GB card.
+1. (Settled by test: ArkOS and dArkOS both boot on this board; see `docs/base-firmware-test.md`. The proposed base is a lean image of the 5.10 kernel and boot loader with a minimal Debian 13, prototyped on the dArkOS card.)
 2. Does the shell replace the games menu at boot, or sit beside it? Andrew said earlier he wants games as one tile, which implies the shell is what boots.
 3. What does "run their own stuff" need beyond the app-folder convention? A way to install apps from the device, or is copying a folder enough?
-4. Is the name Inro?
+4. (Settled: the name is Inro.)
 5. Which devices beyond this one are in scope for a first release?
 6. Wifi and Bluetooth hardware: is an internal module worth pursuing? Andrew asked about mounting the dongle inside the case. The device tree declares a second USB host controller and an SDIO wifi slot; neither is confirmed wired.
-7. What the model actually is.
+7. (Settled: the board is printed `R36S-V20 2025-05-18` and carries the R36 Max's 720×720 panel.)
 
 ## Constraints already known
 

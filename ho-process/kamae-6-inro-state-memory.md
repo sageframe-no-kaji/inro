@@ -9,8 +9,7 @@ Where the build stands. Updated in place at every pause.
   identified as `R36S-V20 2025-05-18` with a 720×720 panel.
 - **NEXT** — Write the seed (Kamae 1) from `ho-process/pre-seed-notes.md` and
   `docs/base-firmware-test.md`.
-- **ACTION ITEMS / BLOCKS** — Andrew to confirm the name Inro; Andrew to decide when the repository
-  goes public; headphone output on dArkOS not re-tested since the speaker fix; the handheld is on the
+- **ACTION ITEMS / BLOCKS** — Andrew to decide when the repository goes public; headphone output on dArkOS not re-tested since the speaker fix; the handheld is on the
   IoT wifi because dArkOS cannot join the WPA2/WPA3 trusted network, and it belongs on the trusted
   one; Music Assistant to be trialled against the HomePods; two undiagnosed freezes under ArkOS after
   something was plugged in.
