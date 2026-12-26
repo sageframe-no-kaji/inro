@@ -1,0 +1,11 @@
+[Unit]
+Description=Route sound to the speaker or the headphone jack (board without a separate amplifier)
+After=sound.target set-playback.service
+
+[Service]
+ExecStart=/usr/local/bin/audio-route.sh
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
