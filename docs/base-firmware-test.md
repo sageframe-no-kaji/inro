@@ -55,3 +55,58 @@ Confirmed by ear on the speaker. Switching to headphones through the new service
 - A base exists that already drives this hardware, so Inro does not need its own kernel or driver work on this device.
 - The base is old. Ubuntu 19.10 left support in 2020, which limits what can be installed from packages and is a poor foundation to publish on. dArkOS, the Debian-based successor, lists the R36 Max as beta; it is the next thing to test.
 - The base is not lean. Most of the 7.2 GB is emulators.
+
+# Base firmware test: dArkOS on the first target
+
+The same test with dArkOS, the Debian-based successor to ArkOS, on 2026-12-25 and 26, using the same spare card. It also boots and works, with a different set of strengths.
+
+## What was tested
+
+| Item | Value |
+|---|---|
+| Image | `dArkOSRE_R36_trixie_04262026.7z`, the April 2026 beta of `southoz/dArkOSRE-R36`, from the project's beta-testing page |
+| Archive SHA-1 | `9b5454b1a9ecb294bd8ca20c1fcd080e231586d1` (the project publishes no checksum for this beta) |
+| Board files | The `dtb/clone/R36S-V12 2023-08-18 R36 MAX` folder, copied to the root of the boot partition as the project's instructions require |
+
+## Which board files, and why
+
+The board is printed `R36S-V20 2025-05-18`. dArkOS lists that board in three batches, all with a 640×480 screen. This unit has a 720×720 panel, a combination the project does not list.
+
+The R36 Max entry was chosen by comparing the candidates with the handheld's stock device tree:
+
+- Its panel setup sequence is byte-for-byte identical to the stock one (370 bytes).
+- Its button wiring is identical to the V20 entries: all 17 button lines match.
+- Its speaker-enable and headphone-detect lines (GPIO 103 and 86) are the ones the stock firmware uses.
+
+## Results
+
+| Check | Result |
+|---|---|
+| Boots to the menu | Yes. The project's own boot loader starts on this board |
+| Screen and buttons | Work |
+| Wifi with the RTL8188EU dongle | Driver present. Joins a WPA2 network. Fails on the WPA2/WPA3 mixed network with "secrets were required, but not provided" |
+| Wifi after a software reboot | Comes back without replugging, unlike ArkOS and the stock firmware |
+| SSH | Works after Options → Enable Remote Services; then enabled at boot by hand |
+| Speaker | Silent as shipped; works after the fix below |
+| Headphones | Work as shipped. Not re-tested after the speaker fix |
+
+Observed on the running system: Debian 13, Python 3.13.5, kernel 4.4.189, 4.7 GB used on the system partition, and only 0.66 GB of memory visible, against 1.46 GB under ArkOS on the same board.
+
+## Speaker fix
+
+The same cause as on ArkOS. In `/boot/rk3326-r36s-linux.dtb` the `use-ext-amplifier` property is removed from the codec node and `spk-volume` set to 6; the shipped file is kept as `rk3326-r36s-linux.dtb.darkos-original`. In `/etc/r36_config.ini`, `alsa_path` is changed from `SPK_HP` to `SPK`; the original is kept as `r36_config.ini.darkos-original`. Changing the route alone, without the device tree edit, did not produce sound.
+
+## ArkOS and dArkOS compared
+
+| | ArkOS (R36 Max build) | dArkOS (R36 beta) |
+|---|---|---|
+| Underlying system | Ubuntu 19.10, out of support | Debian 13 |
+| Python | 3.7 | 3.13 |
+| Kernel | 5.10.160, the stock firmware's family | 4.4.189 |
+| Boot loader | The vendor's, as on the stock card | The project's own |
+| Memory visible | 1.46 GB | 0.66 GB |
+| Joins a WPA2/WPA3 mixed network | Yes | No |
+| Wifi returns after a software reboot | No | Yes |
+| System partition in use | 7.2 GB | 4.7 GB |
+
+Each has one half of what a lean base needs: ArkOS the kernel and boot loader, dArkOS the userland. Both halves are proven on this board, separately.

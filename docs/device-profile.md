@@ -4,7 +4,9 @@ The first Inro target: a cheap Linux handheld bought as a "Pro Max open source c
 
 ## Identity
 
-The model name is not confirmed. The device does not state one, and the order listing ("Handheld Game Console 3.5 Inch IPS Linux Gaming Console 64GB…") is generic and no longer online. It also describes a 3.5-inch black unit, which this is not. By its vertical shell and 720×720 screen, the best guess is an R40XX Pro Max.
+The circuit board is printed `R36S-V20 2025-05-18`, a known R36S-family clone board. Community firmware projects list that board only with a 640×480 screen; this unit carries the 720×720 panel of the R36 Max, a combination none of them lists. It was sold as a "Pro Max open source console" under a generic listing that is no longer online.
+
+The stock card's `rf3536k4ka.dtb` file and its `EMUELEC` and `EEROMS` partition names mark it as one of the "EmuELEC clone" family, alongside the K36, R36 Pro and R36 Max.
 
 What the unit says about itself:
 
