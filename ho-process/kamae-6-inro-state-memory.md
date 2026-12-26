@@ -8,10 +8,10 @@ Where the build stands. Updated in place at every pause.
   the first target from a spare card with screen, buttons, wifi, SSH and speaker working; board
   identified as `R36S-V20 2025-05-18` with a 720×720 panel; seed (Kamae 1) drafted in full at
   `ho-process/kamae-1-inro-seed.md` after three rounds of conversation.
-- **NEXT** — Andrew merges the `docs/seed` pull request, which accepts the seed; then try AirPlay
-  from the handheld to a HomePod and measure sleep and wake, before the System Design (Kamae 2).
+- **NEXT** — Try AirPlay from the handheld to a HomePod and measure the board's sleep and wake;
+  then the System Design (Kamae 2) from `ho-process/kamae-1-inro-seed.md`.
 - **ACTION ITEMS / BLOCKS** — no microphone found on the unit (headset-in-jack test or opening the
-  case would settle it); repository made public 2026-12-26; the seed is on branch `docs/seed`, pushed, with a pull request open; neither route to the HomePods (AirPlay from the handheld, Music Assistant through Home Assistant) has been tried; the board's sleep and wake are unmeasured; headphone output on dArkOS not re-tested since the speaker fix; the handheld is on the
+  case would settle it); repository made public 2026-12-26; seed accepted by merge of pull request 2 on 2026-12-26; neither route to the HomePods (AirPlay from the handheld, Music Assistant through Home Assistant) has been tried; the board's sleep and wake are unmeasured; headphone output on dArkOS not re-tested since the speaker fix; the handheld is on the
   IoT wifi because dArkOS cannot join the WPA2/WPA3 trusted network, and it belongs on the trusted
   one; two undiagnosed freezes under ArkOS after
   something was plugged in.

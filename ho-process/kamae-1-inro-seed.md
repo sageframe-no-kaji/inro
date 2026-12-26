@@ -2,7 +2,7 @@
 title: "Inro — Project Seed"
 type: seed
 stage: kamae
-status: draft
+status: accepted
 tags: [inro, handheld, home-assistant, embedded-linux]
 created: 2026-12-26
 ---
@@ -12,8 +12,8 @@ created: 2026-12-26
 An inrō (印籠) is the small case worn hanging from the sash, made of stacked compartments, each
 holding something wanted within reach.
 
-**Status: draft.** Written on 2026-12-26 from the pre-seed notes, the device documents and three
-rounds of conversation, and revised on his reactions. Not yet marked accepted.
+**Status: accepted.** Written on 2026-12-26 from the pre-seed notes, the device documents and three
+rounds of conversation, and revised on his reactions. Accepted by Andrew on 2026-12-26.
 
 **Soul.** A sealed forty-dollar toy, taken apart and made into something that belongs to the house
 instead of to a company or to one person's phone.
