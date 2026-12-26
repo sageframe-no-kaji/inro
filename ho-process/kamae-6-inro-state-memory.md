@@ -6,12 +6,14 @@ Where the build stands. Updated in place at every pause.
 - **COMPLETED** — 2026-12-26: first target handheld backed up, profiled, and brought up to a root
   shell over wifi on its stock firmware; repository created; ArkOS and dArkOS each proven to boot on
   the first target from a spare card with screen, buttons, wifi, SSH and speaker working; board
-  identified as `R36S-V20 2025-05-18` with a 720×720 panel.
-- **NEXT** — Write the seed (Kamae 1) from `ho-process/pre-seed-notes.md` and
-  `docs/base-firmware-test.md`.
-- **ACTION ITEMS / BLOCKS** — Andrew to decide when the repository goes public; headphone output on dArkOS not re-tested since the speaker fix; the handheld is on the
+  identified as `R36S-V20 2025-05-18` with a 720×720 panel; seed (Kamae 1) drafted in full at
+  `ho-process/kamae-1-inro-seed.md` after three rounds of conversation.
+- **NEXT** — Andrew confirms the one remaining reading in the seed and accepts it; push and merge
+  `docs/seed`; then the System Design (Kamae 2).
+- **ACTION ITEMS / BLOCKS** — no microphone found on the unit (headset-in-jack test or opening the
+  case would settle it); repository made public 2026-12-26; branch `docs/seed` is committed and not yet pushed or merged; neither route to the HomePods (AirPlay from the handheld, Music Assistant through Home Assistant) has been tried; the board's sleep and wake are unmeasured; headphone output on dArkOS not re-tested since the speaker fix; the handheld is on the
   IoT wifi because dArkOS cannot join the WPA2/WPA3 trusted network, and it belongs on the trusted
-  one; Music Assistant to be trialled against the HomePods; two undiagnosed freezes under ArkOS after
+  one; two undiagnosed freezes under ArkOS after
   something was plugged in.
 - **PROJECT LIFECYCLE** — `kamae`
 
