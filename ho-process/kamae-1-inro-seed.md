@@ -13,8 +13,7 @@ An inrō (印籠) is the small case worn hanging from the sash, made of stacked 
 holding something wanted within reach.
 
 **Status: draft.** Written on 2026-12-26 from the pre-seed notes, the device documents and three
-rounds of conversation, and revised once on his reactions. One reading is still to be confirmed,
-at the end.
+rounds of conversation, and revised on his reactions. Not yet marked accepted.
 
 **Soul.** A sealed forty-dollar toy, taken apart and made into something that belongs to the house
 instead of to a company or to one person's phone.
@@ -247,6 +246,8 @@ existing firmware just to get tiles on screen sooner.
 2. Can the handheld send its own sound to a HomePod over AirPlay and hold it for a whole book? If
    not, does Music Assistant play an Audiobookshelf book to the HomePods reliably when asked
    through Home Assistant? The first version depends on one of these and neither has been tried.
+   AirPlay runs over wifi and finds speakers by local-network discovery, so the handheld has to be
+   on a network from which the HomePods can be discovered; it is currently on the IoT wifi.
 3. What draws the launcher and the apps? Language and graphics library are undecided, and memory is
    tight.
 4. What does the Home tile show? "All the lights and all the speakers in all the rooms" needs a
@@ -265,8 +266,3 @@ existing firmware just to get tiles on screen sooner.
     5.10 kernel into the lean image?
 12. Does this board suspend and wake properly on the 5.10 kernel, how long does wake take, and
     how much battery does a day asleep cost? Does wifi come back by itself after a wake?
-
-## Readings to confirm
-
-- "Open", in reply to whether a child should reach everything, is taken to mean every tile is open
-  to everyone.
