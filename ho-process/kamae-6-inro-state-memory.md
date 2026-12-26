@@ -9,9 +9,9 @@ Where the build stands. Updated in place at every pause.
 - **NEXT** — Write the seed (Kamae 1) from `ho-process/pre-seed-notes.md` and
   `docs/base-firmware-test.md`.
 - **ACTION ITEMS / BLOCKS** — Andrew to confirm the name Inro; Andrew to decide when the repository
-  goes public; sound on ArkOS not yet confirmed by ear; dArkOS (Debian-based) not yet tested and
+  goes public; headphone switching on ArkOS not yet confirmed by ear; dArkOS (Debian-based) not yet tested and
   ArkOS's Ubuntu 19.10 base is out of support; Music Assistant to be trialled against the HomePods;
-  the handheld froze once when the wifi dongle was hot-plugged under ArkOS, undiagnosed.
+  the handheld froze twice under ArkOS after something was plugged in (dongle, headphones), undiagnosed.
 - **PROJECT LIFECYCLE** — `kamae`
 
 ## Working memory

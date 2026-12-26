@@ -29,8 +29,9 @@ Compared before first boot, from the image's boot partition and the stock card b
 | Buttons | Work in the menu |
 | Wifi with the RTL8188EU dongle | Works with the dongle in at power-on; the driver is part of the build |
 | SSH | Works after Options → Enable Remote Services; then enabled at boot by hand |
-| Sound | Not confirmed. The mixer and codec are present; nobody has listened yet |
-| Hot-plugging the dongle | The unit froze once when the dongle was plugged in while running. Not reproduced or diagnosed |
+| Sound | Headphones work as shipped. The speaker is silent as shipped and works after two changes, described below |
+| Hot-plugging | The unit froze twice, once after the wifi dongle was plugged in and once after headphones were. ArkOS keeps no logs across boots, so neither is diagnosed |
+| Restart with the dongle in | Wifi did not come back after a software reboot until the dongle was replugged, the same enumeration fault seen on the stock firmware |
 
 Observed on the running system:
 
@@ -39,6 +40,15 @@ Observed on the running system:
 - The system partition is 7.8 GB and 93% full as shipped: `/usr` 3.4 GB, `/home` 2.8 GB, `/opt` 0.7 GB.
 - Mali-G31 graphics libraries and SDL2 are present.
 - No kernel errors in the boot log.
+
+## Speaker fix
+
+This build is made for the R36 Max, which drives its speaker through a separate amplifier chip. The first target has none: its speaker runs off the sound chip's own amplifier. Two changes make the speaker work.
+
+1. **Device tree.** In `/boot/rf3536k4ka.dtb`, the `use-ext-amplifier` property is removed from the codec node (`/i2c@ff180000/pmic@20/codec`) and `spk-volume` is set to the stock value, 6. The shipped file is kept beside it as `rf3536k4ka.dtb.arkos-original`.
+2. **Playback route.** ArkOS sets the mixer's `Playback Path` to `SPK_HP` at boot, which on this board reaches the headphone jack only. The speaker needs `SPK` and headphones need `HP`. `bringup/arkos/audio-route.sh`, run by `bringup/arkos/audio-route.service`, picks the route from the headphone-jack state once a second and restores it when something else resets it.
+
+Confirmed by ear on the speaker. Switching to headphones through the new service has not been listened to yet.
 
 ## What this means for the design
 

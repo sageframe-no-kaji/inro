@@ -27,6 +27,7 @@ The project follows the [Ho System](https://github.com/sageframe-no-kaji/ho-syst
 | `bringup/ports/` | Scripts run from the handheld's Ports menu to get the first shell |
 | `bringup/device/` | The boot script and service definitions installed on the handheld |
 | `bringup/wifi-driver/` | Build script for the wifi driver the stock firmware lacks |
+| `bringup/arkos/` | Sound-routing service added to the ArkOS test card |
 | `ho-process/` | Project process documents: pre-seed notes and the state memory |
 
 `local/` is not in the repository. It holds card backups, firmware images, build trees and binaries on the machine doing the work.
