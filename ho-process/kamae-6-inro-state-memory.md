@@ -16,7 +16,8 @@ Where the build stands. Updated in place at every pause.
 - **ACTION ITEMS / BLOCKS** — the seed is overtaken in three places the System Design must settle
   (vendor 5.10 kernel against mainline; both audio routes and Games now wanted at launch; the
   landscape gap has narrowed); the wifi dongle drops off USB when the unit is handled, on both
-  kernels, so internal wifi or a sturdier fitting needs deciding; thirty-minute AirPlay hold, stereo
+  kernels, and not at all in ten minutes lying untouched, so a sturdier fitting or internal wifi
+  needs deciding; thirty-minute AirPlay hold, stereo
   pair and battery cost asleep are unmeasured; a game has not been confirmed running under ROCKNIX;
   ROCKNIX's overlay generator picks the wrong speaker wiring for this board (worth reporting
   upstream); the unit went down by itself once on dArkOS and would not start with the charger

@@ -166,6 +166,8 @@ run with `/flash` remounted read-write. The automatically generated file is kept
 
 The kernel log shows the same burst of `dwc2` transfer errors followed by a USB disconnect as on dArkOS, far more often: the dongle was detected afresh about sixty times in twenty-two minutes of use, in clusters that matched the unit being picked up or headphones being plugged in. It recovers by itself within a second or two each time, where dArkOS sometimes needed a replug, but SSH sessions were cut repeatedly. The modern kernel does not cure it, so the cause is the dongle, its adapter or the port, not the 4.4 kernel.
 
+A ten-minute watch with the unit lying flat and untouched recorded no drops at all: five minutes idle, then five with a download started on the unit (the transfer itself was not checked). Against roughly sixty re-detections in twenty-two minutes of handling, that points at the physical connection: the dongle sits on a C-to-A adapter in the data port and the joint loses contact when the unit is moved. The port's supply read a steady 4.9 V setting throughout; that figure is the regulator's setting, not a measurement.
+
 ## What carries over to another kernel
 
 dArkOS runs kernel 4.4. The lean image is meant to use another kernel, so:
@@ -203,5 +205,5 @@ Nothing was found that sends sound from a handheld to AirPlay speakers, drives M
 - Minimal Debian 13 on the 5.10 kernel, the pairing the seed calls unproven, has been run by someone else on a board with the same panel.
 - A mainline kernel drives this board: screen, buttons, sound, wifi and suspend all work under ROCKNIX's 7.1.2 with one sound correction. The seed's choice of the vendor 5.10 kernel should be reopened in the System Design.
 - ROCKNIX already does the cross-board work: one image, a generic device tree for clones, and an overlay generated from each unit's stock device tree. Two ways to use it are open: a Debian image built on its kernel and board files, or Inro installed onto ROCKNIX itself.
-- The wifi dongle falls off the bus when the unit is handled, on both kernels. For a remote that is picked up constantly this is the main hardware risk, and it bears on the question of internal wifi.
+- The wifi dongle falls off the bus when the unit is handled, on both kernels, and not when it lies still. For a remote that is picked up constantly this is the main hardware risk. A sturdier fitting is the short answer and internal wifi the long one.
 - The landscape section of the seed is overtaken. Inro's distinct parts are sound to the HomePods and the launcher that holds the tiles together.
