@@ -1,0 +1,10 @@
+--- a/src/rsn_supp/wpa.c	2026-12-26 12:07:34.730379444 -0500
++++ b/src/rsn_supp/wpa.c	2026-12-26 12:07:34.742379845 -0500
+@@ -1578,7 +1578,6 @@
+ 
+ 	if (sm->proto == WPA_PROTO_RSN &&
+ 	    ((sm->ap_rsnxe && !ie->rsnxe) ||
+-	     (!sm->ap_rsnxe && ie->rsnxe) ||
+ 	     (sm->ap_rsnxe && ie->rsnxe &&
+ 	      (sm->ap_rsnxe_len != ie->rsnxe_len ||
+ 	       os_memcmp(sm->ap_rsnxe, ie->rsnxe, sm->ap_rsnxe_len) != 0)))) {
